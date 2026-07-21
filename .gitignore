@@ -1,0 +1,7 @@
+node_modules/
+dist/
+out/
+library/*/
+library/.index.json
+library/.thumbs/
+library/.downloaded.txt

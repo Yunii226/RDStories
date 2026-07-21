@@ -1,0 +1,28 @@
+{
+  "_readme": "Each topic is a list of YouTube search queries. `npm run clips` downloads the top N results of each into library/<topic>/. Add your own topics/queries freely — the app picks up any folder under library/ that has videos in it. YOU are responsible for checking the licence of what you download; keep the 'no copyright' / 'free to use' wording in queries.",
+  "_perQuery": 2,
+  "topics": {
+    "minecraft-parkour": [
+      "minecraft parkour gameplay no copyright 1080p vertical",
+      "minecraft parkour background video free to use 1 hour"
+    ],
+    "subway-surfers": [
+      "subway surfers gameplay no copyright no commentary 1 hour",
+      "subway surfers gameplay free to use background"
+    ],
+    "satisfying": [
+      "satisfying videos no copyright compilation 1 hour",
+      "soap cutting asmr no copyright free to use"
+    ],
+    "gta-stunts": [
+      "gta 5 ramp stunts gameplay no copyright background",
+      "gta 5 gameplay free to use no commentary 1 hour"
+    ],
+    "slime-asmr": [
+      "slime asmr no copyright background video 1 hour"
+    ],
+    "cooking-asmr": [
+      "cooking asmr no copyright free to use background 1 hour"
+    ]
+  }
+}
